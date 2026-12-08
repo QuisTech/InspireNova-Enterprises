@@ -8,3 +8,19 @@
 .DS_Store
 Thumbs.db
 .vercel
+
+# Internal / private files (kept locally, not published publicly)
+admin-documents.html
+GTV_Applicant.html
+InspireNovaInvestorPitchDeck.html
+InspireNova_Investor_PitchDeck.html
+NaijaBizShieldInvestorPitchDeck.html
+TalentMatchInvestorPitchDeck.html
+Backend.html
+Frontend.html
+Full Stack.html
+documents/InspireNova_Overview_2025.pdf
+documents/InspireNova_International_Company_Profile.html
+documents/RFP-9207228_Data_Analysis.pdf
+documents/ToR_WASH_Data_Analysis_RFP-9207228.pdf
+
